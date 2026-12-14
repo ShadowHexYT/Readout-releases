@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "readout",
+  "name": "Readout",
+  "type": "app",
+  "description": "Reads any part of your screen out loud: game dialogue, subtitles, menus. Live translate turns Korean, Japanese and other streams into English voice and captions.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Readout",
+  "category": "Apps"
+}
