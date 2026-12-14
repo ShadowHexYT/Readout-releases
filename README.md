@@ -3,6 +3,16 @@
 <h1 align="center">Readout</h1>
 <p align="center">Reads any part of your screen out loud, and translates live streams as you watch.</p>
 
+## Requirements
+
+- Windows 10 (version 2004) or Windows 11, 64-bit.
+- **For Live translate: a graphics driver with Vulkan.** Every recent NVIDIA (GeForce), AMD (Radeon) and Intel
+  (Arc, Iris, UHD) driver includes it. If Readout says Vulkan is missing, install the latest driver from
+  [NVIDIA](https://www.nvidia.com/en-us/drivers/), [AMD](https://www.amd.com/en/support/download/drivers.html) or
+  [Intel](https://www.intel.com/content/www/us/en/support/detect.html), then restart Readout.
+  You don't need to install Vulkan itself or the Vulkan SDK. Reading the screen works without it.
+- Readout's setup has a **Check your PC** step that tests this and links to the right driver page.
+
 ## Install
 
 1. Open the **[latest release](../../releases/latest)** and download `Readout_x.y.z_x64-setup.exe`
