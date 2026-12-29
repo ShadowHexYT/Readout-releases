@@ -3,6 +3,8 @@
 <h1 align="center">Readout</h1>
 <p align="center">Reads any part of your screen out loud, and translates live streams as you watch.</p>
 
+Listen in English and follow along with captions. With history enabled, search original lines and translations.
+
 ## Requirements
 
 - Windows 10 (version 2004) or Windows 11, 64-bit.
