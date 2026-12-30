@@ -30,6 +30,23 @@ You can draw a region using the keyboard. Press an arrow key to start a box. Use
 
 Exclusive fullscreen games and protected video may give a black image or hide the overlays. If the game moves to another display or changes resolution, redraw the regions.
 
+## Choose a voice
+
+Open **Voices** and press play next to a name to compare voices. You can preview all eight English voices before downloading anything.
+
+| Pack | Voices | Download |
+| --- | --- | --- |
+| [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | June, Ellis, Clara, Theo and Heart | 350 MB |
+| [Qwen 3](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | Aiden, Serena and Ryan | 2.3 GB |
+
+Kokoro starts faster for short lines. Qwen 3 needs more memory and CPU and may take a few seconds to start.
+Download a pack, then choose **Use** to make a voice your default. To hear your own text, type it under **Try it** and choose **Read it**.
+Use **Reading settings** to give a profile or a character a different voice. Word highlighting for the two packs is approximate.
+
+Mimir and Readout share these downloads on the same Windows account. Each app keeps its own selections.
+These eight voices replace Windows speech. Previous Windows assignments follow the new default, June, or Aiden if only Qwen 3 is installed.
+You can download the selected voice pack in setup or under **Voices**. Choose **Refresh** to check for a pack installed by Mimir.
+
 ## Follow a stream
 
 1. Start playback in your browser, player or game. Open **Live translate** and pick the app. Refresh the app list if you started playback after opening Readout. **Every app except Readout** includes other audio such as voice calls and notifications.
@@ -37,7 +54,7 @@ Exclusive fullscreen games and protected video may give a black image or hide th
 3. Open **Live settings** and download a speech model once. **Better** is a good starting point. Choose **Fast** if the transcript falls behind. Download progress continues when you switch pages. You can cancel a download and try again.
 4. Choose voice, captions or both, then **Start listening**. Readout waits for pauses in speech. The first start can take longer while the model loads.
 
-**Stream** adjusts the original app's volume while Live runs. **Voice** adjusts Readout. Stopping Live restores the original mix. For speech in the original language, choose a matching Windows voice. If you scroll up in the transcript, **Jump to latest** resumes following the conversation.
+**Stream** adjusts the original app's volume while Live runs. **Voice** adjusts Readout. Stopping Live restores the original mix. The voices are designed for English. To follow a stream in another language, use captions in the original language or translate it into English. If you scroll up in the transcript, **Jump to latest** resumes following the conversation.
 
 Screen reading and Live run one at a time. Starting one stops the other. Changing the Live source, model or language starts a new transcript. **Copy session** copies up to the last 500 lines, oldest first.
 
@@ -59,7 +76,7 @@ Change or turn off any shortcut in **Settings**. If another app owns a shortcut,
 
 ## Captions, sound and history
 
-In **Reading help**, choose the caption display, size, font, background, position and word highlighting. Automatic placement follows the region being read. Live uses the main display by default. **Captions only** works without a Windows voice.
+In **Reading help**, choose the caption display, size, font, background, position and word highlighting. Automatic placement follows the region being read. Live uses the main display by default. **Captions only** works without a voice pack.
 
 **Lower other apps while reading** temporarily lowers other audio sessions while Readout speaks. This can include voice chat. During Live, this setting also lowers the original stream relative to the Stream slider.
 
@@ -69,6 +86,6 @@ Readout keeps screen previews in memory and processes audio locally. It uses the
 
 ## Requirements
 
-- 64-bit Windows with Windows text recognition installed for the language you want to read. Install Windows voices for spoken playback.
+- 64-bit Windows with Windows text recognition installed for the language you want to read. Download an English voice pack for spoken playback. Qwen 3 needs an x64 processor with AVX2, FMA and F16C.
 - Live translate needs Windows process loopback audio and a graphics driver with **Vulkan**. Windows 11 is recommended. If setup reports missing Vulkan support, update your driver through [NVIDIA](https://www.nvidia.com/en-us/drivers/), [AMD](https://www.amd.com/en/support/download/drivers.html) or [Intel](https://www.intel.com/content/www/us/en/support/detect.html), then restart Readout. Screen reading works without Vulkan.
 - Live translate uses whisper.cpp. English is the translation target. Recognition can miss short phrases or make mistakes with background noise, music and overlapping speakers.
