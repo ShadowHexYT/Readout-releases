@@ -3,7 +3,7 @@
   "id": "readout",
   "name": "Readout",
   "type": "app",
-  "description": "Read game dialogue and chat aloud, follow captions, or translate a stream into English. Use Studio to set up a game, Companion on a second screen, and the quick panel while playing.",
+  "description": "Hear game dialogue and chat in eight local voices, follow captions or translate a stream into English. Use Studio to set up a game and Companion on a second screen.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
