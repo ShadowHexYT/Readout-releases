@@ -3,7 +3,7 @@
   "id": "readout",
   "name": "Readout",
   "type": "app",
-  "description": "Read game dialogue, subtitles and menus aloud. Translate live streams into English voice and captions, then search saved lines in either language.",
+  "description": "Read game dialogue and chat aloud, follow captions, or translate a stream into English. Use Studio to set up a game, Companion on a second screen, and the quick panel while playing.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
